@@ -1,0 +1,76 @@
+.footer-area {
+    background-color: #1D1C1A;
+    color: #ffffff;
+}
+
+.footer-top {
+    padding: 20px 0;
+    border-bottom: 1px solid #ffffff;
+}
+
+.footer-section-title {
+    color: #F70203;
+    font-family: "Arial", Sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-style: normal;
+    letter-spacing: 4px;
+    margin-bottom: 0;
+}
+
+.footer-middle {
+    padding: 20px 0;
+
+    p {
+        margin-bottom: 0;
+    }
+}
+
+.footer-section-title-2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.social-links {
+    display: inline-flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    list-style: none;
+    margin-top: 50px;
+
+    li {
+        width: 30px;
+        height: 30px;
+        border-radius: 100%;
+        background-color: #F70203;
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &.instagram {
+            background-color: #DF00DA;
+        }
+
+        &.linkedin {
+            background-color: #0077B5;
+        }
+
+        &.youtube {
+            background-color: #FF0000;
+        }
+
+        &.facebook {
+            background-color: #4867AA;
+        }
+
+        &.whatsapp {
+            background-color: #25d366;
+        }
+
+        i {
+            color: #ffffff;
+        }
+    }
+}

@@ -1,0 +1,300 @@
+body {
+    padding-top: 116px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: 999;
+    .navbar {
+        background-color: #EFECE7 !important;
+    }
+
+    .expro-mobile-menu {
+        .navbar-nav {
+            .dropdown-menu {
+                transform: inherit !important;
+            }
+
+            li {
+                padding: 0;
+
+                &.active {
+                    a {
+                        color: #C31F26;
+                    }
+                }
+
+                &.menu-item-has-children {
+                    padding: 0;
+                }
+            }
+        }
+
+        .nav-item.dropdown {
+            position: relative;
+
+            .dropdown-toggle:after {
+                position: absolute;
+                right: 0;
+            }
+        }
+
+        a {
+            padding: 5px 10px;
+            color: #000000;
+            font-weight: 600;
+        }
+
+        .sub-menu {
+            margin: 0 0 0 10px;
+            padding: 0;
+
+            li {
+                padding: 0;
+                border: 0;
+            }
+        }
+    }
+}
+
+@media (min-width: 991px) {
+    .navbar-nav {
+        > li {
+            position: relative;
+            padding: 5px 10px;
+
+            &.menu-item-has-children {
+                padding: 5px 15px 5px 10px;
+            }
+
+            a {
+                text-decoration: none;
+                color: #000000;
+
+                &:hover {
+                    color: $primary;
+                }
+            }
+
+            > ul {
+                left: 0;
+            }
+
+            &:last-child {
+                > ul {
+                    left: initial;
+                    right: 0;
+                }
+            }
+        }
+
+    }
+
+
+    .navbar-nav > li:hover > .sub-menu{
+        visibility: visible; /* shows sub-menu */
+        opacity: 1;
+        top: 100%;
+        z-index: 100;
+        //transform: translate(0,0);
+        transition-delay: 0s, 0s, 0.3s;
+    }
+
+    .navbar-nav .sub-menu li:hover > .sub-menu {
+        visibility: visible; /* shows sub-menu */
+        opacity: 1;
+        z-index: 100;
+        transform: translate(0,0);
+        transition-delay: 0s, 0s, 0.3s;
+    }
+
+    //sub menu
+    .sub-menu {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        background: $white;
+        position: absolute;
+        top: 50%;
+        z-index: -1;
+        min-width: 150px;
+        visibility: hidden; /* hides sub-menu */
+        opacity: 0;
+        //transform: translate(0, -2em);
+        transition: all 0.6s ease-in-out 0s, visibility 0s linear 0.3s, z-index 0s linear 0.01s;
+
+        li {
+            border-bottom: 1px solid #e3e3e3;
+
+            &:last-child {
+                border-bottom: 0;
+            }
+
+            &.menu-item-has-children {
+                &:after {
+                    transform: rotate(-90deg);
+                }
+            }
+            
+            a {
+                display: block;
+                padding: 7px 15px 7px 10px;
+                font-size: 16px;
+                color: #000000;
+
+                &:hover {
+                    color: $primary;
+                }
+
+            }
+        }
+
+        > li {
+            position: relative;
+
+            .sub-menu {
+                left: 100%;
+                top: 0;
+                transform: translate(-2em,0);
+            }
+        }
+    }
+
+    //current menu style
+    .menu-item-has-children:hover > a,
+    .single-post .current_page_parent > a ,
+    .current-menu-item > a ,
+    .current-menu-ancestor > a ,
+    .current-menu-parent > a {
+        color: $primary !important;
+        font-size: 16px;
+        text-decoration: none;
+
+        &:hover {
+            color: $primary;
+        }
+    }
+
+    .sub-menu {
+        .current-menu-parent > a,
+        .current-menu-item > a {
+            color: $primary;
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .menu-item-has-children:hover > a,
+    .single-post .current_page_parent > a ,
+    .current-menu-item > a ,
+    .current-menu-ancestor > a ,
+    .current-menu-parent > a {
+        font-size: 14px;
+    }
+
+    .sub-menu {
+        li {
+            a {
+                font-size: 14px;
+            }
+        }
+    }
+
+    .navbar-nav {
+        > li {
+            padding: 5px 5px;
+
+            &.menu-item-has-children {
+                padding: 5px 15px 5px 5px;
+            }
+
+            a {
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+.navbar-nav {
+    .menu-item-has-children {
+        position: relative;
+        &:after {
+            position: absolute;
+            top: 50%;
+            right: 2px;
+            margin-top: 0;
+            display: inline-block;
+            margin-left: .255em;
+            vertical-align: .255em;
+            content: "";
+            border-top: .3em solid;
+            border-right: .3em solid transparent;
+            border-bottom: 0;
+            border-left: .3em solid transparent;
+
+            @media screen and (max-width: 991px) {
+                top: 14px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .menu-item-has-children:hover > a,
+    .single-post .current_page_parent > a ,
+    .current-menu-item > a ,
+    .current-menu-ancestor > a ,
+    .current-menu-parent > a {
+        font-size: 16px;
+    }
+
+    .sub-menu {
+        display: none;
+        li {
+            a {
+                font-size: 16px;
+            }
+        }
+    }
+
+    .sub-menu {
+        list-style: none;
+        padding: 0;
+        margin-left: 16px;
+        li {
+            padding: 5px 10px 5px 0;
+
+            @media screen and (max-width: 991px) {
+                border-bottom: 1px solid #dddddd;
+
+                &:last-of-type {
+                    border-bottom: 0;
+                }
+            }
+
+            a {
+                display: block;
+                text-decoration: none;
+                font-size: 16px;
+            }
+        }
+    }
+
+    .navbar-nav {
+        > li {
+            @media screen and (max-width: 991px) {
+                border-bottom: 1px solid #dddddd;
+            }
+
+            a {
+                display: block;
+                text-decoration: none;
+                font-size: 16px;
+            }
+        }
+    }
+}

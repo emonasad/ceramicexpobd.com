@@ -1,0 +1,154 @@
+/*-------------------------------
+		| CREATE CONTENT |
+---------------------------------*/
+.page-title-area {
+	background-color: #CB372B;
+	color: #ffffff;
+	padding: 20px 0;
+}
+
+.page-title {
+	font-size: 3.1rem;
+    line-height: 1.2727272727;
+	color: #FFFFFF;
+    font-weight: 600;
+    font-weight: 400;
+	margin-bottom: 0;
+
+	@media screen and (max-width: 767px) {
+		font-size: 22px;
+	}
+}
+
+.page-content-area {
+	padding: 80px 0;
+	background-color: #EAE5D2;
+	color: #555555;
+}
+
+.with-background-img {
+	background-image: url(../img/web-site-bg.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.white-card {
+	padding: 80px 40px;
+
+	@media screen and (max-width: 767px) {
+		padding: 40px 20px;
+	}
+}
+
+.white-card-title-wrap {
+	border-top: 3px solid #CF9D36;
+}
+
+.white-card-title {
+	display: inline-block;
+	padding: 20px 20px 20px 20px;
+    background-color: #CB262A;
+    border-radius: 0px 0px 100px 100px;
+	color: #FFFFFF;
+    font-family: "Roboto", Sans-serif;
+    font-weight: 600;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 728px;
+}
+
+.partner-heading {
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 1.5;
+	color: #000000;
+	border-bottom: 1px solid #000000;
+}
+
+.partners-list {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 15px;
+	list-style: none;
+	min-height: 100px;
+
+	@media screen and (max-width: 767px) {
+		flex-wrap: wrap;
+	}
+
+	.partner-logo-item {
+		@media screen and (max-width: 767px) {
+			width: 100%;
+		}
+	}
+}
+
+// post-event-slider
+.single-slider {
+	border-radius: 20px;
+	.swiper-slide {
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: left center;
+        }
+    }
+
+    .swiper-button-next, .swiper-button-prev {
+        color: #C31F26;
+    }
+}
+
+// Gallery 
+.gallery-item-card {
+	position: relative;
+	overflow: hidden;
+	border-radius: 20px;
+	cursor: zoom-in;
+
+	&:hover {
+		&::before {
+			height: 100%;
+			width: 100%;
+		}
+
+		&:after {
+			opacity: 1;
+		}
+	}
+
+	&:before {
+		position: absolute;
+		content: "";
+		height: 1px;
+		width: 1px;
+		background-color: rgba(0,0,0,0.2);
+		left: 50%;
+		top: 50%;
+		transform: translate(-50%,-50%);
+		transition: 0.4s all;
+	}
+}
+
+.cxp-table {
+	@media screen and (max-width: 767px) {
+		font-size: 14px;
+
+		th {
+			font-size: 14px;
+			font-weight: 500;
+			padding: 5px;
+		}
+
+		strong {
+			font-weight: 400;
+		}
+
+		td {
+			padding: 5px;
+		}
+	}
+}
